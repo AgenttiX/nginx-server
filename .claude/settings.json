@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "allow": [
+      "Bash(git add *)",
+      "Bash(git pull *)"
+    ],
+    "ask": [
+      "Bash(git push *)",
+      "PowerShell(git push *)"
+    ],
+    "deny": [
+      "Read(//etc/letsencrypt/accounts/**/private_key.json)",
+      "Read(//etc/letsencrypt/**/privkey*.pem)",
+      "Read(//etc/letsencrypt/ssl-dhparams.pem)",
+      "Read(//etc/nginx/dhparam/dhparam.pem)"
+    ]
+  },
+  "enabledPlugins": {
+    "claude-security@claude-plugins-official": true,
+    "github@claude-plugins-official": true,
+    "pyright-lsp@claude-plugins-official": true,
+    "security-guidance@claude-plugins-official": true
+  }
+}
